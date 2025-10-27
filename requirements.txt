@@ -1,0 +1,9 @@
+requests
+ipykernel
+python-dotenv
+google-generativeai
+pydantic
+docling
+lancedb
+streamlit
+tiktoken
